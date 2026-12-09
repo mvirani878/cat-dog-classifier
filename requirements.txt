@@ -1,0 +1,6 @@
+flask
+gunicorn
+pillow
+numpy
+tensorflow-cpu
+keras>=3.10
