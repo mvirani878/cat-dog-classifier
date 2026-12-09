@@ -3,7 +3,7 @@
 Classifies an uploaded photo as a cat or a dog using a Convolutional Neural Network (CNN)
 built with TensorFlow/Keras.
 
-**🔗 Live demo:** [https://YOUR-APP-NAME.onrender.com/]
+**🔗 Live demo:** [https://cat-dog-image-classifier-izs5.onrender.com]
 ---
 
 ## Problem
